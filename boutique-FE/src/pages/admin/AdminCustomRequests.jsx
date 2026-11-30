@@ -10,7 +10,7 @@ import {
   HiOutlineXMark,
 } from 'react-icons/hi2'
 
-const API_URL = 'http://localhost:5000/api/custom-requests'
+const API_URL = 'https://luna-boutique.onrender.com/api/custom-requests'
 
 const statusOptions = [
   'Pending',

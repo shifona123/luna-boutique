@@ -8,7 +8,7 @@ import {
 
 const WishlistContext = createContext(null)
 
-const API_URL = 'http://localhost:5000/api/wishlist'
+const API_URL = 'https://luna-boutique.onrender.com/api/wishlist'
 
 // Get authentication token
 const getToken = () => localStorage.getItem('lunaToken')

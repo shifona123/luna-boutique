@@ -3,7 +3,7 @@ import { createContext, useContext, useEffect, useState } from 'react'
 
 const CartContext = createContext()
 
-const API_URL = 'http://localhost:5000/api/cart'
+const API_URL = 'https://luna-boutique.onrender.com/api/cart'
 
 // Get authentication token
 const getToken = () => localStorage.getItem('lunaToken')

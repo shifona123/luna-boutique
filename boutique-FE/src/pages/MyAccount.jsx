@@ -95,7 +95,7 @@ const MyAccount = () => {
         }
 
         const response = await fetch(
-          'http://localhost:5000/api/addresses',
+          'https://luna-boutique.onrender.com/api/addresses',
           {
             method: 'GET',
             headers: {
@@ -134,7 +134,7 @@ const MyAccount = () => {
       }
 
       const response = await fetch(
-        'http://localhost:5000/api/auth/profile',
+        'https://luna-boutique.onrender.com/api/auth/profile',
         {
           method: 'PUT',
           headers: {
@@ -235,8 +235,8 @@ const MyAccount = () => {
       const isEditing = Boolean(addressForm._id)
 
       const url = isEditing
-        ? `http://localhost:5000/api/addresses/${addressForm._id}`
-        : 'http://localhost:5000/api/addresses'
+        ? `https://luna-boutique.onrender.com/api/addresses/${addressForm._id}`
+        : 'https://luna-boutique.onrender.com/api/addresses'
 
       const response = await fetch(url, {
         method: isEditing ? 'PUT' : 'POST',
@@ -301,7 +301,7 @@ const MyAccount = () => {
       }
 
       const response = await fetch(
-        `http://localhost:5000/api/addresses/${id}`,
+        `https://luna-boutique.onrender.com/api/addresses/${id}`,
         {
           method: 'DELETE',
           headers: {

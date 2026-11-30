@@ -9,7 +9,7 @@ import {
   HiOutlineShoppingBag,
 } from 'react-icons/hi2'
 
-const API_URL = 'http://localhost:5000/api/products'
+const API_URL = 'https://luna-boutique.onrender.com/api/products'
 
 const emptyForm = {
   name: '',

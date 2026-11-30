@@ -34,7 +34,7 @@ const ProductDetails = () => {
         setError('')
 
         const response = await fetch(
-          `http://localhost:5000/api/products/${id}`
+          `https://luna-boutique.onrender.com/api/products/${id}`
         )
 
         const data = await response.json()

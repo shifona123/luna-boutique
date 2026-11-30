@@ -13,7 +13,7 @@ import {
   HiOutlineShoppingBag,
 } from 'react-icons/hi2'
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = 'https://luna-boutique.onrender.com/api'
 
 const formatPrice = (amount) => {
   return new Intl.NumberFormat('en-IN', {
