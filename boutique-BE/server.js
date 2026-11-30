@@ -19,13 +19,18 @@ const wishlistRoutes = require('./routes/wishlistRoutes')
 
 const app = express()
 
-// Middleware
+// CORS Configuration
 app.use(
   cors({
-    origin: 'http://localhost:5173',
+    origin: [
+      'http://localhost:5173',
+      'https://luna-boutique-store.vercel.app',
+    ],
+    credentials: true,
   })
 )
 
+// Middleware
 app.use(express.json())
 
 // Test Route
