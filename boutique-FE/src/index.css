@@ -1,0 +1,78 @@
+
+@import "tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes scroll-right {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll-right {
+  animation: scroll-right 30s linear infinite;
+}
+
+
+
+/* LUNA BOUTIQUE - AUTOMATIC HORIZONTAL GALLERY */
+
+.gallery-track {
+  animation: luna-gallery-scroll 38s linear infinite;
+}
+
+.gallery-marquee:hover .gallery-track {
+  animation-play-state: paused;
+}
+
+@keyframes luna-gallery-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-track {
+    animation: none;
+  }
+}
+
+
+/* Hide the scrollbar only while the LUNA login page is displayed */
+html:has(.luna-login-page) {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html:has(.luna-login-page)::-webkit-scrollbar {
+  display: none;
+}
+
+
+/* Full-screen admin login */
+html:has(.luna-admin-login),
+body:has(.luna-admin-login),
+#root:has(.luna-admin-login) {
+  height: 100%;
+  overflow: hidden;
+}
