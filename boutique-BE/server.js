@@ -24,7 +24,8 @@ app.use(
   cors({
     origin: [
       'http://localhost:5173',
-      'https://luna-boutique-store.vercel.app',
+      'https://luna-boutique-store-git-main-shifona123.vercel.app',
+      'https://luna-boutique-store-7wr2ms3t2-shifona123.vercel.app',
     ],
     credentials: true,
   })
